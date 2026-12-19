@@ -1,0 +1,64 @@
+{
+  "source": [
+    "allenai/reward-bench-results",
+    "allenai/reward-bench-2-results"
+  ],
+  "rev": [
+    "96302cc604e4f257dc526272c803c4eff27e3469",
+    "b19c7033e964187d12e74a43a07f2d727a3d37e5"
+  ],
+  "datasets": [
+    "168d848cdbbea9764fae4a544dc9ca1e6cca4931",
+    "7ff08853b0d5686e79b13fda8677024f566a104a"
+  ],
+  "original": [
+    "Nexusflow/Starling-RM-34B",
+    "OpenAssistant/reward-model-deberta-v3-large-v2",
+    "Ray2333/GRM-Gemma-2B-rewardmodel-ft",
+    "internlm/internlm2-7b-reward",
+    "openbmb/UltraRM-13b",
+    "allenai/llama-3-tulu-2-8b-uf-mean-rm",
+    "Skywork/Skywork-Reward-Gemma-2-27B"
+  ],
+  "bridge_order": [
+    "Nexusflow/Starling-RM-34B",
+    "OpenAssistant/reward-model-deberta-v3-large-v2",
+    "internlm/internlm2-7b-reward",
+    "openbmb/UltraRM-13b",
+    "weqweasdas/RM-Mistral-7B",
+    "PKU-Alignment/beaver-7b-v1.0-reward",
+    "sfairXC/FsfairX-LLaMA3-RM-v0.1",
+    "CIR-AMS/BTRM_Qwen2_7b_0613",
+    "NCSOFT/Llama-3-OffsetBias-RM-8B",
+    "LxzGordon/URM-LLaMa-3.1-8B",
+    "nicolinho/QRM-Gemma-2-27B",
+    "OpenAssistant/oasst-rm-2-pythia-6.9b-epoch-1",
+    "OpenAssistant/oasst-rm-2.1-pythia-1.4b-epoch-2.5",
+    "PKU-Alignment/beaver-7b-v2.0-reward",
+    "Ray2333/GRM-Llama3-8B-rewardmodel-ft",
+    "Ray2333/GRM-gemma2-2B-rewardmodel-ft",
+    "Ray2333/GRM-llama3-8B-distill",
+    "Ray2333/GRM-llama3-8B-sftreg",
+    "Skywork/Skywork-Reward-Llama-3.1-8B-v0.2",
+    "Skywork/Skywork-Reward-Llama-3.1-8B",
+    "hendrydong/Mistral-RM-for-RAFT-GSHF-v0",
+    "infly/INF-ORM-Llama3.1-70B",
+    "internlm/internlm2-1_8b-reward",
+    "internlm/internlm2-20b-reward",
+    "nicolinho/QRM-Llama3.1-8B-v2",
+    "openbmb/Eurus-RM-7b",
+    "weqweasdas/RM-Gemma-2B",
+    "weqweasdas/RM-Gemma-7B",
+    "weqweasdas/hh_rlhf_rm_open_llama_3b"
+  ],
+  "base_digest": "871f8725cebc559cbc7b6c87d97953e4606c5a20cdea21dbf1ae6bc29ec659ad",
+  "prior_prefix": {
+    "Nexusflow/Starling-RM-34B": "c39eda8ef12863d5457044a114c4eaf217f8bd3e79a8a06f90797344bdf2abae",
+    "OpenAssistant/reward-model-deberta-v3-large-v2": "0df92b8ab9b083185660871f1dd67b880906d307fed76720a4380dc8253e3e4f",
+    "Ray2333/GRM-Gemma-2B-rewardmodel-ft": "4dc11430dbae7ec43b23822030133d12ca5ec6538cb3db48c24bbefc1c75f606",
+    "internlm/internlm2-7b-reward": "fee99181158c75c45675b912da6e70253b8a025c4c18dbdec7f4a7711e66e084",
+    "openbmb/UltraRM-13b": "83cff925a392218558a028062a6884608bedb3094f60d345b98f0a79354224d8",
+    "allenai/llama-3-tulu-2-8b-uf-mean-rm": "c6992be90ccbacfee7ffc867c7a4680dcd2df5b606d2c544fdf60db1e18cae47",
+    "Skywork/Skywork-Reward-Gemma-2-27B": "9c1d162cf8b6873bc0fa77df5f41fdca07c2f83adab4eeeccdea04fa25868856"
+  }
+}

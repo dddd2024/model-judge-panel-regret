@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this version when using the aggregate results or the analysis programs. Cite the upstream sources separately."
+type: dataset
+title: "Model-judge panel regret, aggregate data and analysis code"
+authors:
+  - name: "dddd2024"
+version: "1.0.0"
+date-released: 2026-12-19
+repository-code: "https://github.com/dddd2024/model-judge-panel-regret"
+url: "https://github.com/dddd2024/model-judge-panel-regret/tree/v1.0.0"
+keywords:
+  - majority voting
+  - minimax regret
+  - partial identification
+  - model evaluation

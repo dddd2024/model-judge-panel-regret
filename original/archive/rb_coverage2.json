@@ -1,0 +1,121 @@
+{
+  "dataset": "allenai/reward-bench-results",
+  "revision": "96302cc604e4f257dc526272c803c4eff27e3469",
+  "access": "metadata and numeric score columns only. Stop at subset. Exclude non-HEP and text.",
+  "qualified": [
+    {
+      "model": "Nexusflow/Starling-RM-34B",
+      "cols": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "bytes_read": 266977,
+      "prefix_sha256": "c39eda8ef12863d5457044a114c4eaf217f8bd3e79a8a06f90797344bdf2abae",
+      "n": 164
+    },
+    {
+      "model": "OpenAssistant/reward-model-deberta-v3-large-v2",
+      "cols": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "bytes_read": 277338,
+      "prefix_sha256": "0df92b8ab9b083185660871f1dd67b880906d307fed76720a4380dc8253e3e4f",
+      "n": 164
+    },
+    {
+      "model": "Ray2333/GRM-Gemma-2B-rewardmodel-ft",
+      "cols": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "bytes_read": 416402,
+      "prefix_sha256": "4dc11430dbae7ec43b23822030133d12ca5ec6538cb3db48c24bbefc1c75f606",
+      "n": 164
+    },
+    {
+      "model": "internlm/internlm2-7b-reward",
+      "cols": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "bytes_read": 424061,
+      "prefix_sha256": "fee99181158c75c45675b912da6e70253b8a025c4c18dbdec7f4a7711e66e084",
+      "n": 164
+    },
+    {
+      "model": "openbmb/UltraRM-13b",
+      "cols": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "bytes_read": 406517,
+      "prefix_sha256": "83cff925a392218558a028062a6884608bedb3094f60d345b98f0a79354224d8",
+      "n": 164
+    },
+    {
+      "model": "allenai/llama-3-tulu-2-8b-uf-mean-rm",
+      "cols": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "bytes_read": 456581,
+      "prefix_sha256": "c6992be90ccbacfee7ffc867c7a4680dcd2df5b606d2c544fdf60db1e18cae47",
+      "n": 164
+    },
+    {
+      "model": "Skywork/Skywork-Reward-Gemma-2-27B",
+      "cols": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "bytes_read": 391434,
+      "prefix_sha256": "9c1d162cf8b6873bc0fa77df5f41fdca07c2f83adab4eeeccdea04fa25868856",
+      "n": 164
+    }
+  ],
+  "excluded": {},
+  "utc": "2026-12-19T12:40:24.337919+00:00"
+}

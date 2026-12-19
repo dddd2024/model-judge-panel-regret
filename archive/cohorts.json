@@ -1,0 +1,202 @@
+{
+ "counts": {
+  "A": {
+   "blocks": 18,
+   "complete": 113,
+   "strata": {
+    "livebench-math": 13,
+    "livebench-reasoning": 34,
+    "livecodebench": 6,
+    "mmlu-pro": 60
+   }
+  },
+  "A_cross": {
+   "blocks": 17,
+   "complete": 108,
+   "strata": {
+    "livebench-math": 13,
+    "livebench-reasoning": 31,
+    "livecodebench": 6,
+    "mmlu-pro": 58
+   }
+  },
+  "B": {
+   "blocks": 26,
+   "complete": 159,
+   "strata": {
+    "hep-python": 159
+   }
+  },
+  "B_shared": {
+   "blocks": 26,
+   "complete": 158,
+   "strata": {
+    "hep-python": 158
+   }
+  },
+  "C": {
+   "blocks": 74,
+   "complete": 444,
+   "strata": {
+    "math-prm": 444
+   }
+  },
+  "C_shared": {
+   "blocks": 74,
+   "complete": 444,
+   "strata": {
+    "math-prm": 444
+   }
+  },
+  "D1": {
+   "blocks": 26,
+   "complete": 157,
+   "strata": {
+    "precise-if": 157
+   }
+  },
+  "D1_shared": {
+   "blocks": 25,
+   "complete": 154,
+   "strata": {
+    "precise-if": 154
+   }
+  },
+  "D2": {
+   "blocks": 26,
+   "complete": 158,
+   "strata": {
+    "precise-if": 158
+   }
+  },
+  "D2_shared": {
+   "blocks": 25,
+   "complete": 154,
+   "strata": {
+    "precise-if": 154
+   }
+  },
+  "D3": {
+   "blocks": 26,
+   "complete": 159,
+   "strata": {
+    "precise-if": 159
+   }
+  },
+  "D3_shared": {
+   "blocks": 25,
+   "complete": 154,
+   "strata": {
+    "precise-if": 154
+   }
+  },
+  "E": {
+   "blocks": 74,
+   "complete": 444,
+   "strata": {
+    "math-prm": 444
+   }
+  },
+  "E_shared": {
+   "blocks": 74,
+   "complete": 444,
+   "strata": {
+    "math-prm": 444
+   }
+  },
+  "F": {
+   "blocks": 26,
+   "complete": 159,
+   "strata": {
+    "hep-python": 159
+   }
+  },
+  "F_shared": {
+   "blocks": 26,
+   "complete": 158,
+   "strata": {
+    "hep-python": 158
+   }
+  },
+  "j10_6": {
+   "blocks": 30,
+   "complete": 186,
+   "strata": {
+    "livebench-math": 26,
+    "livebench-reasoning": 56,
+    "livecodebench": 13,
+    "mmlu-pro": 91
+   }
+  },
+  "j10_6_cross": {
+   "blocks": 17,
+   "complete": 108,
+   "strata": {
+    "livebench-math": 13,
+    "livebench-reasoning": 31,
+    "livecodebench": 6,
+    "mmlu-pro": 58
+   }
+  },
+  "j10_9": {
+   "blocks": 29,
+   "complete": 186,
+   "strata": {
+    "livebench-math": 28,
+    "livebench-reasoning": 56,
+    "livecodebench": 11,
+    "mmlu-pro": 91
+   }
+  },
+  "j10_9_cross": {
+   "blocks": 17,
+   "complete": 108,
+   "strata": {
+    "livebench-math": 13,
+    "livebench-reasoning": 31,
+    "livecodebench": 6,
+    "mmlu-pro": 58
+   }
+  },
+  "j5_9": {
+   "blocks": 18,
+   "complete": 113,
+   "strata": {
+    "livebench-math": 14,
+    "livebench-reasoning": 33,
+    "livecodebench": 6,
+    "mmlu-pro": 60
+   }
+  },
+  "j5_9_cross": {
+   "blocks": 17,
+   "complete": 108,
+   "strata": {
+    "livebench-math": 13,
+    "livebench-reasoning": 31,
+    "livecodebench": 6,
+    "mmlu-pro": 58
+   }
+  }
+ },
+ "digest": "6c05ec132031c5850d7f4fccbe55952435bf28d7b6b110f4f4f6380fb130e9ce",
+ "time": "2026-12-19T13:37:50.659257+00:00",
+ "unresolved": {
+  "('livebench-math', 0, 0)": 13,
+  "('livebench-math', 0, 1)": 1,
+  "('livebench-math', 1, 0)": 34,
+  "('livebench-math', 1, 1)": 8,
+  "('livebench-reasoning', 0, 0)": 34,
+  "('livebench-reasoning', 0, 1)": 10,
+  "('livebench-reasoning', 1, 0)": 48,
+  "('livebench-reasoning', 1, 1)": 6,
+  "('livecodebench', 0, 0)": 6,
+  "('livecodebench', 0, 1)": 2,
+  "('livecodebench', 1, 0)": 30,
+  "('livecodebench', 1, 1)": 4,
+  "('mmlu-pro', 0, 0)": 60,
+  "('mmlu-pro', 0, 1)": 4,
+  "('mmlu-pro', 1, 0)": 86,
+  "('mmlu-pro', 1, 1)": 4
+ }
+}

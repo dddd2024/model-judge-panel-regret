@@ -1,0 +1,181 @@
+{
+ "common_sensitivity": {
+  "livebench-math": [
+   56,
+   8,
+   1,
+   2
+  ],
+  "livebench-reasoning": [
+   98,
+   13,
+   2,
+   1
+  ],
+  "livecodebench": [
+   42,
+   1,
+   0,
+   1
+  ],
+  "mmlu-pro": [
+   154,
+   31,
+   5,
+   1
+  ]
+ },
+ "raw_A": 350,
+ "dedup_A": 350,
+ "A": {
+  "livebench-math": [
+   56,
+   13,
+   2,
+   1
+  ],
+  "livebench-reasoning": [
+   98,
+   34,
+   5,
+   4
+  ],
+  "livecodebench": [
+   42,
+   6,
+   1,
+   0
+  ],
+  "mmlu-pro": [
+   154,
+   60,
+   10,
+   0
+  ]
+ },
+ "five": {
+  "livebench-math": [
+   56,
+   13,
+   2,
+   1
+  ],
+  "livebench-reasoning": [
+   98,
+   31,
+   5,
+   1
+  ],
+  "livecodebench": [
+   42,
+   6,
+   1,
+   0
+  ],
+  "mmlu-pro": [
+   154,
+   55,
+   9,
+   1
+  ]
+ },
+ "B": {
+  "hep-python": [
+   164,
+   159,
+   26,
+   3
+  ]
+ },
+ "order": [
+  {
+   "model": 0,
+   "tie1": 41,
+   "invalid1": 9,
+   "both": 262,
+   "conflict": 106
+  },
+  {
+   "model": 1,
+   "tie1": 22,
+   "invalid1": 1,
+   "both": 311,
+   "conflict": 90
+  },
+  {
+   "model": 2,
+   "tie1": 16,
+   "invalid1": 1,
+   "both": 323,
+   "conflict": 73
+  },
+  {
+   "model": 3,
+   "tie1": 73,
+   "invalid1": 1,
+   "both": 226,
+   "conflict": 88
+  },
+  {
+   "model": 4,
+   "tie1": 20,
+   "invalid1": 9,
+   "both": 298,
+   "conflict": 100
+  },
+  {
+   "model": 5,
+   "tie1": 151,
+   "invalid1": 20,
+   "both": 119,
+   "conflict": 34
+  },
+  {
+   "model": 6,
+   "tie1": 13,
+   "invalid1": 0,
+   "both": 323,
+   "conflict": 64
+  },
+  {
+   "model": 7,
+   "tie1": 18,
+   "invalid1": 1,
+   "both": 313,
+   "conflict": 76
+  },
+  {
+   "model": 8,
+   "tie1": 14,
+   "invalid1": 0,
+   "both": 331,
+   "conflict": 72
+  },
+  {
+   "model": 9,
+   "tie1": 27,
+   "invalid1": 0,
+   "both": 311,
+   "conflict": 76
+  },
+  {
+   "model": 10,
+   "tie1": 14,
+   "invalid1": 5,
+   "both": 322,
+   "conflict": 47
+  }
+ ],
+ "both_complete_rows": 53,
+ "reverse_blocks": 0,
+ "B_ties": [
+  1,
+  1,
+  0,
+  0,
+  3,
+  0,
+  1
+ ],
+ "blocks_sha256": "871f8725cebc559cbc7b6c87d97953e4606c5a20cdea21dbf1ae6bc29ec659ad"
+}

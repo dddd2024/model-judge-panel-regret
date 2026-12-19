@@ -1,0 +1,37 @@
+[
+ {
+  "model": "Nexusflow/Starling-RM-34B",
+  "aligned_pairs": 164,
+  "prefix_verified": true
+ },
+ {
+  "model": "OpenAssistant/reward-model-deberta-v3-large-v2",
+  "aligned_pairs": 164,
+  "prefix_verified": true
+ },
+ {
+  "model": "Ray2333/GRM-Gemma-2B-rewardmodel-ft",
+  "aligned_pairs": 164,
+  "prefix_verified": true
+ },
+ {
+  "model": "internlm/internlm2-7b-reward",
+  "aligned_pairs": 164,
+  "prefix_verified": true
+ },
+ {
+  "model": "openbmb/UltraRM-13b",
+  "aligned_pairs": 164,
+  "prefix_verified": true
+ },
+ {
+  "model": "allenai/llama-3-tulu-2-8b-uf-mean-rm",
+  "aligned_pairs": 164,
+  "prefix_verified": true
+ },
+ {
+  "model": "Skywork/Skywork-Reward-Gemma-2-27B",
+  "aligned_pairs": 164,
+  "prefix_verified": true
+ }
+]

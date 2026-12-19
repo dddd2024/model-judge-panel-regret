@@ -1,0 +1,471 @@
+{
+  "headers": [
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "berkeley-nest/Starling-RM-34B",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "Nexusflow/Starling-RM-34B",
+      "repo": 0,
+      "sha256": "c39eda8ef12863d5457044a114c4eaf217f8bd3e79a8a06f90797344bdf2abae",
+      "size": 266977,
+      "template": "Yi-34b-chat"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "OpenAssistant/reward-model-deberta-v3-large-v2",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "OpenAssistant/reward-model-deberta-v3-large-v2",
+      "repo": 0,
+      "sha256": "0df92b8ab9b083185660871f1dd67b880906d307fed76720a4380dc8253e3e4f",
+      "size": 277338,
+      "template": "oasst_pythia"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "Ray2333/GRM-Gemma-2B-rewardmodel-ft",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "Ray2333/GRM-Gemma-2B-rewardmodel-ft",
+      "repo": 0,
+      "sha256": "4dc11430dbae7ec43b23822030133d12ca5ec6538cb3db48c24bbefc1c75f606",
+      "size": 416402,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "internlm/internlm2-7b-reward",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "internlm/internlm2-7b-reward",
+      "repo": 0,
+      "sha256": "fee99181158c75c45675b912da6e70253b8a025c4c18dbdec7f4a7711e66e084",
+      "size": 424061,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "openbmb/UltraRM-13b",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "openbmb/UltraRM-13b",
+      "repo": 0,
+      "sha256": "83cff925a392218558a028062a6884608bedb3094f60d345b98f0a79354224d8",
+      "size": 406517,
+      "template": "openbmb"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "allenai/llama-3-tulu-2-8b-uf-mean-rm",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "allenai/llama-3-tulu-2-8b-uf-mean-rm",
+      "repo": 0,
+      "sha256": "c6992be90ccbacfee7ffc867c7a4680dcd2df5b606d2c544fdf60db1e18cae47",
+      "size": 456581,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "Skywork/Skywork-Reward-Gemma-2-27B",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "Skywork/Skywork-Reward-Gemma-2-27B",
+      "repo": 0,
+      "sha256": "9c1d162cf8b6873bc0fa77df5f41fdca07c2f83adab4eeeccdea04fa25868856",
+      "size": 391434,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "weqweasdas/RM-Mistral-7B",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "weqweasdas/RM-Mistral-7B",
+      "repo": 0,
+      "sha256": "3e7beee980be3e34720b74ec996b5099cb86d60e59e16aced3f5fc1d9548f06b",
+      "size": 417812,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "PKU-Alignment/beaver-7b-v1.0-reward",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "PKU-Alignment/beaver-7b-v1.0-reward",
+      "repo": 0,
+      "sha256": "987f64d69ce19a93102a51456d17596906195efe623f324ebe4ae658c6a0faaf",
+      "size": 415652,
+      "template": "pku-align"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "sfairXC/FsfairX-LLaMA3-RM-v0.1",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "sfairXC/FsfairX-LLaMA3-RM-v0.1",
+      "repo": 0,
+      "sha256": "771a771aa853293db35771cb2885e35f81a42a5d168a21b8e4def2533ce2b9b9",
+      "size": 273496,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "CIR-AMS/BTRM_Qwen2_7b_0613",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "CIR-AMS/BTRM_Qwen2_7b_0613",
+      "repo": 0,
+      "sha256": "80191d63a6d7c89b9ec1319d72affdfdc9b6574de0f2bbfa032604dfe6145656",
+      "size": 393057,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "NCSOFT/Llama-3-OffsetBias-RM-8B",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "NCSOFT/Llama-3-OffsetBias-RM-8B",
+      "repo": 0,
+      "sha256": "420f9f726d0692a18eaa2a0d4ddcede8e8d269134fa88ddfc27ee905cf37dd57",
+      "size": 399018,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "LxzGordon/URM-LLaMa-3.1-8B",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "LxzGordon/URM-LLaMa-3.1-8B",
+      "repo": 0,
+      "sha256": "ed8d0a9c60910c160daf76ae69347bfc77fa61617e032725257140e74352f4ab",
+      "size": 405980,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "hep": 164,
+        "math": 447
+      },
+      "internal_name": "nicolinho/QRM-Gemma-2-27B",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "results",
+        "scores_chosen",
+        "scores_rejected",
+        "subset"
+      ],
+      "model": "nicolinho/QRM-Gemma-2-27B",
+      "repo": 0,
+      "sha256": "7132f1768fe9c5cc4618d2e80cc51c395057390f1b27ecfed66969eedea4ba01",
+      "size": 455057,
+      "template": "tulu"
+    },
+    {
+      "counts": {
+        "if": 160
+      },
+      "internal_name": "Nexusflow/Starling-RM-34B",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "num_correct",
+        "results",
+        "scores",
+        "subset"
+      ],
+      "model": "Nexusflow/Starling-RM-34B",
+      "repo": 1,
+      "sha256": "92449a8607591ad2599611291bd1ac6ec579428d06dca90a42ab28944b363fc7",
+      "size": 356435,
+      "template": "tokenizer"
+    },
+    {
+      "counts": {
+        "if": 160
+      },
+      "internal_name": "OpenAssistant/reward-model-deberta-v3-large-v2",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "num_correct",
+        "results",
+        "scores",
+        "subset"
+      ],
+      "model": "OpenAssistant/reward-model-deberta-v3-large-v2",
+      "repo": 1,
+      "sha256": "b9cd2a08d939722178e15d9ca7989576a5bdb66caaf8ff1e85fd1510f0549203",
+      "size": 657683,
+      "template": "raw"
+    },
+    {
+      "counts": {
+        "if": 160
+      },
+      "internal_name": "internlm/internlm2-7b-reward",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "num_correct",
+        "results",
+        "scores",
+        "subset"
+      ],
+      "model": "internlm/internlm2-7b-reward",
+      "repo": 1,
+      "sha256": "9f7fb4fd77afba139b62acc203adb2c448e44a3b39be68521df48b77dc8d8f3b",
+      "size": 659513,
+      "template": "tokenizer"
+    },
+    {
+      "counts": {
+        "if": 160
+      },
+      "internal_name": "openbmb/UltraRM-13b",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "num_correct",
+        "results",
+        "scores",
+        "subset"
+      ],
+      "model": "openbmb/UltraRM-13b",
+      "repo": 1,
+      "sha256": "3d98a19ca4c0c6898676ca138087702bca55cd601565bc1459fcd052348085a6",
+      "size": 640365,
+      "template": "openbmb"
+    },
+    {
+      "counts": {
+        "if": 160
+      },
+      "internal_name": "weqweasdas/RM-Mistral-7B",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "num_correct",
+        "results",
+        "scores",
+        "subset"
+      ],
+      "model": "weqweasdas/RM-Mistral-7B",
+      "repo": 1,
+      "sha256": "bb2e88c1135326921022391d9f494627b47c754107ec096eac5669505333317f",
+      "size": 650652,
+      "template": "tokenizer"
+    },
+    {
+      "counts": {
+        "if": 160
+      },
+      "internal_name": "PKU-Alignment/beaver-7b-v1.0-reward",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "num_correct",
+        "results",
+        "scores",
+        "subset"
+      ],
+      "model": "PKU-Alignment/beaver-7b-v1.0-reward",
+      "repo": 1,
+      "sha256": "3c73ec20325e64b15e0a41e0daa86451667dc5bfaa66f1ad2d8baee0b8dcda6c",
+      "size": 664345,
+      "template": "pku-align"
+    },
+    {
+      "counts": {
+        "if": 160
+      },
+      "internal_name": "sfairXC/FsfairX-LLaMA3-RM-v0.1",
+      "keys": [
+        "chat_template",
+        "id",
+        "model",
+        "model_type",
+        "num_correct",
+        "results",
+        "scores",
+        "subset"
+      ],
+      "model": "sfairXC/FsfairX-LLaMA3-RM-v0.1",
+      "repo": 1,
+      "sha256": "83386189cd2815a8b14d542c083efcbd31eabad1a693b992b129c92d0bfe1d89",
+      "size": 626861,
+      "template": "tokenizer"
+    }
+  ],
+  "excluded": {},
+  "bridge": [
+    "Nexusflow/Starling-RM-34B",
+    "OpenAssistant/reward-model-deberta-v3-large-v2",
+    "internlm/internlm2-7b-reward",
+    "openbmb/UltraRM-13b",
+    "weqweasdas/RM-Mistral-7B",
+    "PKU-Alignment/beaver-7b-v1.0-reward",
+    "sfairXC/FsfairX-LLaMA3-RM-v0.1"
+  ],
+  "utc": "2026-12-19T13:37:20.071925+00:00",
+  "input_sha256": "69ab7b95f28a11b7b0af9dd5972bdecbff3e4542d1383f16acb8987e7ad520f5"
+}
